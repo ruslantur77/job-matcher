@@ -1,0 +1,17 @@
+# Секреты
+.env
+
+# Локальные данные пайплайна (SQLite и пр.)
+data/
+
+# Виртуальное окружение uv
+.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
