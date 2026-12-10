@@ -48,9 +48,9 @@ cp .env.example .env   # затем заполните ключи
 
 | Переменная | По умолчанию | Описание |
 | --- | --- | --- |
-| `LLM_BASE_URL` | `https://api.openai.com/v1` | Базовый URL OpenAI-совместимого API (OpenRouter: `https://openrouter.ai/api/v1`, DeepSeek: `https://api.deepseek.com/v1`) |
+| `LLM_BASE_URL` | — | Базовый URL OpenAI-совместимого API (OpenRouter: `https://openrouter.ai/api/v1`, DeepSeek: `https://api.deepseek.com/v1`) |
 | `LLM_API_KEY` | — | API-ключ провайдера (обязателен) |
-| `LLM_MODEL` | `gpt-4o-mini` | Идентификатор модели у провайдера |
+| `LLM_MODEL` | — | Идентификатор модели у провайдера |
 | `LLM_CONCURRENCY` | `3` | Максимум одновременных запросов к LLM |
 | `LLM_CUSTOM_INSTRUCTIONS` | — | Дополнительные инструкции: стиль и фокус письма. Пусто — официально-деловой стиль по умолчанию |
 
@@ -58,7 +58,7 @@ cp .env.example .env   # затем заполните ключи
 
 | Переменная | По умолчанию | Описание |
 | --- | --- | --- |
-| `HH_SEARCH_TEXT` | `Аналитик данных` | Поисковый запрос |
+| `HH_SEARCH_TEXT` | — | Поисковый запрос |
 | `HH_AREA` | — | ID региона (см. справочник ниже) |
 | `HH_SCHEDULE` | — | Код графика работы (см. ниже) |
 | `HH_EXPERIENCE` | — | Код требуемого опыта (см. ниже) |
